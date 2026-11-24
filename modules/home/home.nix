@@ -23,7 +23,7 @@
         stylix
         zoxide
         zsh
-        slippi
+        swaylock
       ];
     };
     homeManager.base = {

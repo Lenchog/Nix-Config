@@ -11,6 +11,7 @@
         inputs.musnix.nixosModules.musnix
       ];
       musnix.enable = true;
+      security.pam.services.swaylock = { };
       programs = {
         uwsm = {
           enable = true;
