@@ -18,7 +18,7 @@
         yazi
         # Apps
         easyeffects
-        tetrio-desktop
+        obsidian
         nautilus
         vesktop
         pavucontrol
