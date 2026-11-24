@@ -6,9 +6,6 @@
       programs.helix = with pkgs; {
         enable = true;
         defaultEditor = true;
-        extraPackages = [
-          inputs.nil
-        ];
         settings = {
           theme = lib.mkForce "t_catppuccin_mocha";
           editor = {
@@ -54,6 +51,11 @@
               language-servers = [ "jdtls" ];
             }
             {
+              name = "html";
+              auto-format = true;
+              language-servers = [ "superhtml" ];
+            }
+            {
               name = "haskell";
               auto-format = true;
               language-servers = [ "haskell-language-server-wrapper" ];
@@ -70,7 +72,7 @@
               command = "${jdt-language-server}/bin/jdtls";
             };
             nil = {
-              command = "${inputs.nil}/bin/nil";
+              command = "${pkgs.nil}/bin/nil";
             };
             haskell-language-server-wrapper = {
               command = "${pkgs.haskell-language-server}/bin/haskell-language-server-wrapper";

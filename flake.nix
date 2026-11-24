@@ -7,7 +7,6 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";
-    nil.url = "github:oxalica/nil";
     garf.url = "github:lenchog/garf";
     nix-minecraft.url = "github:Infinidoge/nix-minecraft";
     musnix.url = "github:musnix/musnix";
