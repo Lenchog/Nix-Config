@@ -12,7 +12,6 @@
         };
         consoleLogLevel = 0;
         initrd = {
-          verbose = false;
           availableKernelModules = [
             "xhci_pci"
             "nvme"
